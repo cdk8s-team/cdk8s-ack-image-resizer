@@ -1560,9 +1560,9 @@ base64-js@^1.3.1:
   integrity sha512-AKpaYlHn8t4SVbOHCy+b5+KKgvR4vrsD8vbvrbiQJps7fKDTkjkDry6ji0rUJjC0kzbNePLwzxq8iypo41qeWA==
 
 baseline-browser-mapping@^2.11.37:
-  version "2.11.44"
-  resolved "https://registry.yarnpkg.com/baseline-browser-mapping/-/baseline-browser-mapping-2.11.44.tgz#fe622137f53b0def4f979493662b55ec3dddb564"
-  integrity sha512-PLpJYAY52EQ4M5wQLvf3P4xUN5YkMKgvSj4blxNwUphH7AqgHzXSscLg1xGVHJp0Q7bWAONvTQ8NjUo3R5ERIw==
+  version "2.11.45"
+  resolved "https://registry.yarnpkg.com/baseline-browser-mapping/-/baseline-browser-mapping-2.11.45.tgz#eb6340ef1cd166acfbca0eb4b9cd58e06be14bc4"
+  integrity sha512-jGxu1T0sEMbUclTZUWjvzFS07g157xXDJsNtift5Tj/j1anqGYRDV9YriaNBWImKyzOMvKS4VLP7azfl4D4gWQ==
 
 before-after-hook@^2.2.0:
   version "2.2.3"
@@ -2188,9 +2188,9 @@ ejs@^3.1.7:
     jake "^10.8.5"
 
 electron-to-chromium@^1.5.486:
-  version "1.5.511"
-  resolved "https://registry.yarnpkg.com/electron-to-chromium/-/electron-to-chromium-1.5.511.tgz#a3f59d71eb8dd1e168a65630951bbee55d3639c2"
-  integrity sha512-QNtMvwPwR+V6o22/rK59BeKI7BQSElZysdRb1jZUEYBMZ1B+5dGm2fVU2u0t0tyteFsu9oVTI41/M37GQpAWcA==
+  version "1.5.513"
+  resolved "https://registry.yarnpkg.com/electron-to-chromium/-/electron-to-chromium-1.5.513.tgz#b15f803f35555c0c323feac2ab0b64b0aeebc91a"
+  integrity sha512-JVZ/CPo464h3W7kSoNzxEa4ddkBcHN+7g7Fb0TggXL/pWBDrAVqs01AH3eYrvUIsRxARl05Y2C42QYVVqFgYvA==
 
 emittery@^0.13.1:
   version "0.13.1"
